@@ -1,0 +1,2206 @@
+{
+  "tool": "CodeQL",
+  "rules": 57,
+  "sampleResults": [
+    {
+      "ruleId": "cs/expose-implementation",
+      "level": "warning",
+      "message": "'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](1).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](2).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](3).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](4).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](5).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](6).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](7).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](8).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](9).\n'ToArray' exposes the internal representation stored in field 'array'. The value may be modified [after this call to ToArray](10).",
+      "file": "src/Infrastructure/src/Emulator/Peripherals/Peripherals/USBDeprecated/USBDescriptor.cs",
+      "region": {
+        "startLine": 18,
+        "startColumn": 31,
+        "endColumn": 38
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'ExpectedHeader' is vulnerable to mutation.",
+      "file": "lib/BigGustave/src/BigGustave/HeaderValidationResult.cs",
+      "region": {
+        "startLine": 5,
+        "startColumn": 39,
+        "endColumn": 53
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'rNums' is vulnerable to mutation.",
+      "file": "lib/bc-csharp/crypto/bzip2/src/BZip2Constants.cs",
+      "region": {
+        "startLine": 48,
+        "startColumn": 38,
+        "endColumn": 43
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'crc32Table' is vulnerable to mutation.",
+      "file": "lib/bc-csharp/crypto/bzip2/src/CRC.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 38,
+        "endColumn": 48
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'Alpha0' is vulnerable to mutation.",
+      "file": "lib/bc-csharp/crypto/src/math/ec/abc/Tnaf.cs",
+      "region": {
+        "startLine": 40,
+        "startColumn": 46,
+        "endColumn": 52
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'Alpha0Tnaf' is vulnerable to mutation.",
+      "file": "lib/bc-csharp/crypto/src/math/ec/abc/Tnaf.cs",
+      "region": {
+        "startLine": 53,
+        "startColumn": 42,
+        "endColumn": 52
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'Alpha1' is vulnerable to mutation.",
+      "file": "lib/bc-csharp/crypto/src/math/ec/abc/Tnaf.cs",
+      "region": {
+        "startLine": 62,
+        "startColumn": 46,
+        "endColumn": 52
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'Alpha1Tnaf' is vulnerable to mutation.",
+      "file": "lib/bc-csharp/crypto/src/math/ec/abc/Tnaf.cs",
+      "region": {
+        "startLine": 75,
+        "startColumn": 42,
+        "endColumn": 52
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'SupportedCPUTypes' is vulnerable to mutation.",
+      "file": "src/Infrastructure/src/Emulator/Cores/Arm/ArmPerformanceMonitoringUnit.cs",
+      "region": {
+        "startLine": 34,
+        "startColumn": 39,
+        "endColumn": 56
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'SiliconLabsEui64OUI' is vulnerable to mutation.",
+      "file": "src/Infrastructure/src/Emulator/Peripherals/Peripherals/Miscellaneous/SiLabs/EFR32xG24_FlashUserData.cs",
+      "region": {
+        "startLine": 110,
+        "startColumn": 39,
+        "endColumn": 58
+      }
+    },
+    {
+      "ruleId": "cs/static-array",
+      "level": "warning",
+      "message": "The array constant 'SupportedVPDPages' is vulnerable to mutation.",
+      "file": "src/Infrastructure/src/Emulator/Peripherals/Peripherals/Storage/UFSDevice.cs",
+      "region": {
+        "startLine": 1319,
+        "startColumn": 59,
+        "endColumn": 76
+      }
+    },
+    {
+      "ruleId": "cs/cast-from-abstract-to-concrete-collection",
+      "level": "warning",
+      "message": "Questionable cast from abstract 'IEnumerable<IPeripheral>' to concrete implementation 'List<IPeripheral>'.",
+      "file": "src/Infrastructure/src/Emulator/Main/Core/Machine.cs",
+      "region": {
+        "startLine": 1995,
+        "startColumn": 22,
+        "endColumn": 58
+      }
+    },
+    {
+      "ruleId": "cs/cast-from-abstract-to-concrete-collection",
+      "level": "warning",
+      "message": "Questionable cast from abstract 'IEnumerable<IPeripheral>' to concrete implementation 'List<IPeripheral>'.",
+      "file": "src/Infrastructure/src/Emulator/Main/Core/Machine.cs",
+      "region": {
+        "startLine": 2044,
+        "startColumn": 22,
+        "endColumn": 52
+      }
+    },
+    {
+      "ruleId": "cs/cast-from-abstract-to-concrete-collection",
+      "level": "warning",
+      "message": "Questionable cast from abstract 'IEnumerable<IPeripheral>' to concrete implementation 'List<IPeripheral>'.",
+      "file": "src/Infrastructure/src/Emulator/Main/Core/Machine.cs",
+      "region": {
+        "startLine": 2054,
+        "startColumn": 22,
+        "endColumn": 52
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/bc-csharp/crypto/src/openssl/PEMReader.cs",
+      "region": {
+        "startLine": 34,
+        "startColumn": 18,
+        "endColumn": 27
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/bc-csharp/crypto/src/openssl/PEMWriter.cs",
+      "region": {
+        "startLine": 26,
+        "startColumn": 15,
+        "endColumn": 24
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Box.cs",
+      "region": {
+        "startLine": 43,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Button.cs",
+      "region": {
+        "startLine": 45,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Calendar.cs",
+      "region": {
+        "startLine": 41,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Canvas.cs",
+      "region": {
+        "startLine": 41,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/CheckBox.cs",
+      "region": {
+        "startLine": 41,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ColorPicker.cs",
+      "region": {
+        "startLine": 36,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ColorSelector.cs",
+      "region": {
+        "startLine": 38,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ComboBox.cs",
+      "region": {
+        "startLine": 40,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ComboBoxEntry.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ComboBoxEntry.cs",
+      "region": {
+        "startLine": 102,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/TextEntry.cs",
+      "region": {
+        "startLine": 44,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/DatePicker.cs",
+      "region": {
+        "startLine": 65,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Dialog.cs",
+      "region": {
+        "startLine": 45,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Window.cs",
+      "region": {
+        "startLine": 41,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Expander.cs",
+      "region": {
+        "startLine": 14,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/FileSelector.cs",
+      "region": {
+        "startLine": 42,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/FolderSelector.cs",
+      "region": {
+        "startLine": 34,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/FontSelector.cs",
+      "region": {
+        "startLine": 47,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Frame.cs",
+      "region": {
+        "startLine": 41,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Label.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/LinkLabel.cs",
+      "region": {
+        "startLine": 56,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ListBox.cs",
+      "region": {
+        "startLine": 44,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/MenuButton.cs",
+      "region": {
+        "startLine": 39,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Notebook.cs",
+      "region": {
+        "startLine": 38,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/PasswordEntry.cs",
+      "region": {
+        "startLine": 21,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/PopupWindow.cs",
+      "region": {
+        "startLine": 62,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/RadioButton.cs",
+      "region": {
+        "startLine": 45,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/RichTextView.cs",
+      "region": {
+        "startLine": 41,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ScrollView.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/SpinButton.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/Table.cs",
+      "region": {
+        "startLine": 46,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/ToggleButton.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/UtilityWindow.cs",
+      "region": {
+        "startLine": 37,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/class-name-matches-base-class",
+      "level": "warning",
+      "message": "Class has the same name as its base class.",
+      "file": "lib/termsharp/xwt/Xwt/Xwt/WebView.cs",
+      "region": {
+        "startLine": 44,
+        "startColumn": 23,
+        "endColumn": 40
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [unionURI](1).",
+      "file": "lib/bc-csharp/crypto/src/pkix/PkixNameConstraintValidator.cs",
+      "region": {
+        "startLine": 1284,
+        "startColumn": 22,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [close](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 80,
+        "startColumn": 27,
+        "endColumn": 32
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [write](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 89,
+        "startColumn": 28,
+        "endColumn": 33
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [read](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 128,
+        "startColumn": 30,
+        "endColumn": 34
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [socket](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 211,
+        "startColumn": 27,
+        "endColumn": 33
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [strcpy](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 188,
+        "startColumn": 30,
+        "endColumn": 36
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [open](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 68,
+        "startColumn": 27,
+        "endColumn": 31
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [ioctl](1).\nConfusing method name, compare with [ioctl](2).\nConfusing method name, compare with [ioctl](3).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 170,
+        "startColumn": 27,
+        "endColumn": 32
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [ioctl](1).\nConfusing method name, compare with [ioctl](2).\nConfusing method name, compare with [ioctl](3).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 161,
+        "startColumn": 27,
+        "endColumn": 32
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [read](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 110,
+        "startColumn": 30,
+        "endColumn": 34
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [ioctl](1).\nConfusing method name, compare with [ioctl](2).\nConfusing method name, compare with [ioctl](3).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 179,
+        "startColumn": 27,
+        "endColumn": 32
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [strerror](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 197,
+        "startColumn": 30,
+        "endColumn": 38
+      }
+    },
+    {
+      "ruleId": "cs/confusing-method-name",
+      "level": "warning",
+      "message": "Confusing method name, compare with [bind](1).",
+      "file": "src/Infrastructure/src/Emulator/Main/Utilities/LibCWrapper.cs",
+      "region": {
+        "startLine": 229,
+        "startColumn": 27,
+        "endColumn": 31
+      }
+    },
+    {
+      "ruleId": "cs/confusing-override-name",
+      "level": "warning",
+      "message": "It is confusing to have methods ForAll in CustomContainer and Forall in Container.",
+      "file": "lib/termsharp/xwt/Xwt.Gtk/Xwt.GtkBackend/BoxBackend.cs",
+      "region": {
+        "startLine": 172,
+        "startColumn": 27,
+        "endColumn": 33
+      }
+    },
+    {
+      "ruleId": "cs/confusing-override-name",
+      "level": "warning",
+      "message": "It is confusing to have methods ForAll in CustomCanvas and Forall in Container.",
+      "file": "lib/termsharp/xwt/Xwt.Gtk/Xwt.GtkBackend/CanvasBackend.cs",
+      "region": {
+        "startLine": 152,
+        "startColumn": 27,
+        "endColumn": 33
+      }
+    },
+    {
+      "ruleId": "cs/confusing-override-name",
+      "level": "warning",
+      "message": "It is confusing to have methods ForAll in DesignerBox and Forall in Container.",
+      "file": "lib/termsharp/xwt/Xwt.Gtk/Xwt.GtkBackend/DesignerSurfaceBackend.cs",
+      "region": {
+        "startLine": 79,
+        "startColumn": 27,
+        "endColumn": 33
+      }
+    },
+    {
+      "ruleId": "cs/confusing-override-name",
+      "level": "warning",
+      "message": "It is confusing to have methods AfterDeserialization in PythonEngine and AfterDeSerialization in PeripheralPythonEngine.",
+      "file": "src/Infrastructure/src/Emulator/Main/Core/PythonEngine.cs",
+      "region": {
+        "startLine": 162,
+        "startColumn": 22,
+        "endColumn": 42
+      }
+    },
+    {
+      "ruleId": "cs/confusing-override-name",
+      "level": "warning",
+      "message": "It is confusing to have methods AfterDeSerialization in PeripheralPythonEngine and AfterDeserialization in PythonEngine.",
+      "file": "src/Infrastructure/src/Emulator/Main/Peripherals/Python/PeripheralPythonEngine.cs",
+      "region": {
+        "startLine": 95,
+        "startColumn": 22,
+        "endColumn": 42
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/CommandInteraction.cs",
+      "region": {
+        "startLine": 149,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/AntShell/AntShell/Commands/ICommandInteraction.cs",
+      "region": {
+        "startLine": 50,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'st' is too short.",
+      "file": "lib/AntShell/AntShell/Prompt.cs",
+      "region": {
+        "startLine": 89,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/AntShell/AntShell/Shell.cs",
+      "region": {
+        "startLine": 92,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 's' is too short.",
+      "file": "lib/AntShell/AntShell/Shell.cs",
+      "region": {
+        "startLine": 130,
+        "startColumn": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'q' is too short.",
+      "file": "lib/AntShell/AntShell/Shell.cs",
+      "region": {
+        "startLine": 138,
+        "startColumn": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 's' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/BasicTerminalEmulator.cs",
+      "region": {
+        "startLine": 43,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/BasicTerminalEmulator.cs",
+      "region": {
+        "startLine": 45,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/BasicTerminalEmulator.cs",
+      "region": {
+        "startLine": 54,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/IOProvider.cs",
+      "region": {
+        "startLine": 52,
+        "startColumn": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/IOProvider.cs",
+      "region": {
+        "startLine": 91,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/IOProvider.cs",
+      "region": {
+        "startLine": 127,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/IOProvider.cs",
+      "region": {
+        "startLine": 210,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/IOProvider.cs",
+      "region": {
+        "startLine": 235,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 189,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'cs' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 204,
+        "startColumn": 37,
+        "endColumn": 39
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'cs' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 217,
+        "startColumn": 37,
+        "endColumn": 39
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'ep' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 295,
+        "startColumn": 21,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'vb' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 502,
+        "startColumn": 21,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 562,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 582,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'cs' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 747,
+        "startColumn": 29,
+        "endColumn": 31
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'uc' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 760,
+        "startColumn": 37,
+        "endColumn": 39
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'uc' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 779,
+        "startColumn": 41,
+        "endColumn": 43
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 276,
+        "startColumn": 33,
+        "endColumn": 34
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 320,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/NavigableTerminalEmulator.cs",
+      "region": {
+        "startLine": 334,
+        "startColumn": 33,
+        "endColumn": 34
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/AntShell/AntShell/Terminal/VirtualCursor.cs",
+      "region": {
+        "startLine": 85,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Adam7.cs",
+      "region": {
+        "startLine": 65,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Adam7.cs",
+      "region": {
+        "startLine": 90,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 's1' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Adler32Checksum.cs",
+      "region": {
+        "startLine": 20,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 's2' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Adler32Checksum.cs",
+      "region": {
+        "startLine": 23,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Adler32Checksum.cs",
+      "region": {
+        "startLine": 26,
+        "startColumn": 26,
+        "endColumn": 27
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Crc32.cs",
+      "region": {
+        "startLine": 17,
+        "startColumn": 23,
+        "endColumn": 24
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'j' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Crc32.cs",
+      "region": {
+        "startLine": 20,
+        "startColumn": 26,
+        "endColumn": 27
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Crc32.cs",
+      "region": {
+        "startLine": 42,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Crc32.cs",
+      "region": {
+        "startLine": 57,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Crc32.cs",
+      "region": {
+        "startLine": 72,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Crc32.cs",
+      "region": {
+        "startLine": 78,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 46,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'j' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 64,
+        "startColumn": 42,
+        "endColumn": 43
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'k' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 67,
+        "startColumn": 46,
+        "endColumn": 47
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'a' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 182,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 183,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 184,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'p' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 198,
+        "startColumn": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'pa' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 199,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'pb' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 200,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'pc' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/Decoder.cs",
+      "region": {
+        "startLine": 201,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'y' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 48,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'x' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 50,
+        "startColumn": 26,
+        "endColumn": 27
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 167,
+        "startColumn": 26,
+        "endColumn": 27
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'y' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 178,
+        "startColumn": 26,
+        "endColumn": 27
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'x' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 183,
+        "startColumn": 30,
+        "endColumn": 31
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'r' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 187,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'g' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 188,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 189,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/PngBuilder.cs",
+      "region": {
+        "startLine": 296,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/RawPngData.cs",
+      "region": {
+        "startLine": 53,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'us' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/RawPngData.cs",
+      "region": {
+        "startLine": 119,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/BigGustave/src/BigGustave/StreamHelper.cs",
+      "region": {
+        "startLine": 30,
+        "startColumn": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/CxxDemangler/CxxDemangler/Parsers/Expression.cs",
+      "region": {
+        "startLine": 368,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/CxxDemangler/CxxDemangler/Parsers/SourceName.cs",
+      "region": {
+        "startLine": 31,
+        "startColumn": 31,
+        "endColumn": 32
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/CxxDemangler/CxxDemangler/SimpleStringParser.cs",
+      "region": {
+        "startLine": 38,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/ELF.cs",
+      "region": {
+        "startLine": 240,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/ELF.cs",
+      "region": {
+        "startLine": 258,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/ELF.cs",
+      "region": {
+        "startLine": 279,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/ELFReader.cs",
+      "region": {
+        "startLine": 44,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/Sections/StringTable.cs",
+      "region": {
+        "startLine": 47,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/Sections/StringTable.cs",
+      "region": {
+        "startLine": 64,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/ELF/Sections/SymbolTable.cs",
+      "region": {
+        "startLine": 34,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MachO/MachO.cs",
+      "region": {
+        "startLine": 43,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MachO/SymbolTable.cs",
+      "region": {
+        "startLine": 40,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/BigEndianBitConverter.cs",
+      "region": {
+        "startLine": 91,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/BigEndianBitConverter.cs",
+      "region": {
+        "startLine": 109,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/EndianBinaryReader.cs",
+      "region": {
+        "startLine": 513,
+        "startColumn": 9,
+        "endColumn": 10
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/EndianBinaryReader.cs",
+      "region": {
+        "startLine": 540,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/EndianBinaryReader.cs",
+      "region": {
+        "startLine": 542,
+        "startColumn": 9,
+        "endColumn": 10
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/EndianBitConverter.cs",
+      "region": {
+        "startLine": 374,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/EndianBitConverter.cs",
+      "region": {
+        "startLine": 390,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/EndianBitConverter.cs",
+      "region": {
+        "startLine": 407,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/LittleEndianBitConverter.cs",
+      "region": {
+        "startLine": 91,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/MiscUtil/LittleEndianBitConverter.cs",
+      "region": {
+        "startLine": 109,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/PE/NamesTable.cs",
+      "region": {
+        "startLine": 13,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/PE/NamesTable.cs",
+      "region": {
+        "startLine": 18,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'b' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/PE/NamesTable.cs",
+      "region": {
+        "startLine": 22,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/PE/PE.cs",
+      "region": {
+        "startLine": 38,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/UImage/UImageReader.cs",
+      "region": {
+        "startLine": 39,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/UImage/UImageReader.cs",
+      "region": {
+        "startLine": 71,
+        "startColumn": 12,
+        "endColumn": 13
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'j' is too short.",
+      "file": "lib/ELFSharp/ELFSharp/UImage/UImageReader.cs",
+      "region": {
+        "startLine": 74,
+        "startColumn": 13,
+        "endColumn": 14
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/InpliTftpServer/libtftp/TftpServer.cs",
+      "region": {
+        "startLine": 200,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/InpliTftpServer/libtftp/TftpServer.cs",
+      "region": {
+        "startLine": 259,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/InpliTftpServer/libtftp/TftpServer.cs",
+      "region": {
+        "startLine": 339,
+        "startColumn": 22,
+        "endColumn": 23
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/BultinSurrogates/SurrogateForDictionary.cs",
+      "region": {
+        "startLine": 28,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/BultinSurrogates/SurrogateForHashtable.cs",
+      "region": {
+        "startLine": 29,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/BultinSurrogates/SurrogateForISerializable.cs",
+      "region": {
+        "startLine": 23,
+        "startColumn": 17,
+        "endColumn": 18
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/BultinSurrogates/SurrogateForISerializable.cs",
+      "region": {
+        "startLine": 44,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/BultinSurrogates/SurrogateForSortedList.cs",
+      "region": {
+        "startLine": 28,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Generators/WriteMethodGenerator.cs",
+      "region": {
+        "startLine": 108,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Generators/WriteMethodGenerator.cs",
+      "region": {
+        "startLine": 218,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Generators/WriteMethodGenerator.cs",
+      "region": {
+        "startLine": 482,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Generators/WriteMethodGenerator.cs",
+      "region": {
+        "startLine": 245,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Helpers.cs",
+      "region": {
+        "startLine": 309,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectIdentifier.cs",
+      "region": {
+        "startLine": 43,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'id' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectIdentifier.cs",
+      "region": {
+        "startLine": 76,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectIdentifierContext.cs",
+      "region": {
+        "startLine": 20,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectIdentifierContext.cs",
+      "region": {
+        "startLine": 29,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 64,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 100,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 135,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 434,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 438,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 467,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 479,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 504,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 517,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'j' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 529,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectReader.cs",
+      "region": {
+        "startLine": 614,
+        "startColumn": 29,
+        "endColumn": 30
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectWriter.cs",
+      "region": {
+        "startLine": 100,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectWriter.cs",
+      "region": {
+        "startLine": 480,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectWriter.cs",
+      "region": {
+        "startLine": 495,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'j' is too short.",
+      "file": "lib/Migrant/Migrant/ObjectWriter.cs",
+      "region": {
+        "startLine": 511,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'lo' is too short.",
+      "file": "lib/Migrant/Migrant/PrimitiveReader.cs",
+      "region": {
+        "startLine": 251,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'hi' is too short.",
+      "file": "lib/Migrant/Migrant/PrimitiveReader.cs",
+      "region": {
+        "startLine": 253,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Utilities/AutoResizingList.cs",
+      "region": {
+        "startLine": 75,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Utilities/AutoResizingList.cs",
+      "region": {
+        "startLine": 99,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/Utilities/AutoResizingList.cs",
+      "region": {
+        "startLine": 121,
+        "startColumn": 21,
+        "endColumn": 22
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'id' is too short.",
+      "file": "lib/Migrant/Migrant/Utilities/IdentifiedElementsList.cs",
+      "region": {
+        "startLine": 22,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'c' is too short.",
+      "file": "lib/Migrant/Migrant/Utilities/OneToManyMap.cs",
+      "region": {
+        "startLine": 22,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'fd' is too short.",
+      "file": "lib/Migrant/Migrant/VersionTolerance/FieldDescriptor.cs",
+      "region": {
+        "startLine": 76,
+        "startColumn": 17,
+        "endColumn": 19
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/VersionTolerance/MethodDescriptor.cs",
+      "region": {
+        "startLine": 38,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    },
+    {
+      "ruleId": "cs/short-variable-name",
+      "level": "warning",
+      "message": "Variable name 'i' is too short.",
+      "file": "lib/Migrant/Migrant/VersionTolerance/MethodDescriptor.cs",
+      "region": {
+        "startLine": 44,
+        "startColumn": 25,
+        "endColumn": 26
+      }
+    }
+  ]
+}
